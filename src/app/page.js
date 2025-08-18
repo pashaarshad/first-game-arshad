@@ -6,7 +6,7 @@ export default function Home() {
   const [position, setPosition] = useState({ x: 50, y: 50 });
   const [keys, setKeys] = useState({});
 
-  // Handle keydown and keyup events
+  // Handle keydown and keyup events ok
   useEffect(() => {
     const handleKeyDown = (e) => {
       setKeys(prev => ({ ...prev, [e.key]: true }));
